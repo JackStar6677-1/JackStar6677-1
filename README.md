@@ -39,26 +39,23 @@
 
 | Project | Focus | Stack |
 |---|---|---|
-| **[OmniAST](https://github.com/JackStar6677-1/omniast)** | Universal graph-native AST kernel & compiler for autonomous AI swarms | Rust · Tokio · Axum · WASM |
-| **[DrakesPurpur](https://github.com/SlimefunNewHorizons/DrakesPurpur)** | High-throughput Minecraft server engine with embedded native Rust engine | Java 25 LTS · Rust Panama FFM |
-| **[StarSuites](https://github.com/SlimefunNewHorizons/Drakes-Suites)** | Monorepo consolidation and hardening of 180+ Slimefun addons | Java 21 · Paper 1.21.11 |
-| **[SAORI](https://github.com/JackStar6677-1/saori)** | Omnichannel autonomous SRE orchestrator and self-healing multi-agent fleet | Python · FastAPI · SQLite WAL |
+| **[DrakesPurpur](https://github.com/SlimefunNewHorizons/DrakesPurpur)** | Minecraft server engine running DrakesCraft in production, with an experimental Rust bridge | Java 25 · Purpur 26.2 · Rust (Panama FFM) |
+| **[DrakeStar Launcher](https://github.com/SlimefunNewHorizons/DrakeStar-Launcher)** | Open-source desktop launcher with signed builds | Tauri 2 · Rust · Svelte 5 |
+| **[StarSuites](https://github.com/SlimefunNewHorizons/Drakes-Suites)** | 9 suites consolidating 94 Slimefun addons and 180+ micro-plugins | Java 25 · Purpur 26.2 · SQLite WAL |
+| **[Slimefun 6](https://github.com/SlimefunNewHorizons/Slimefun6)** | Maintained Slimefun core for Minecraft 1.21 → 26.2 | Java 25 · Paper / Purpur |
+| **OmniAST** *(private)* | Graph-native AST kernel and compiler for AI agents | Rust · Tokio · Axum · WASM |
+| **SAORI** *(private)* | Operations orchestrator: monitoring, backups, tickets and Discord | Python · FastAPI · SQLite WAL |
 
 ---
 
-### 📊 GitHub Activity & Real Metrics
+### 📊 GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=JackStar6677-1&theme=tokyonight&hide_border=true" alt="JackStar Streak Stats" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JackStar6677-1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="JackStar GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JackStar6677-1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
 ---
 
-<sub>📖 Looking for the deep architectural whitepaper and engineering pillars? Read the [Extended Dossier (README.extendido.md)](./README.extendido.md).</sub>
+<sub>📖 Looking for background, areas of work and certifications? Read the [Extended Dossier (README.extendido.md)](./README.extendido.md).</sub>
 
 </div>
